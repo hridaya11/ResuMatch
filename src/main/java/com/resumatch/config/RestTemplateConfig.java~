@@ -1,0 +1,4 @@
+package com.resumatch.config;
+
+public class RestTemplateConfig {
+}
